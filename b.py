@@ -1,15 +1,26 @@
-s1 = [4,3,2,7,8,2,3,1] #[5,6]
-s2 = [1,1] # [2]
+s1 = [
+  ["1","1","1","1","0"],
+  ["1","1","0","1","0"],
+  ["1","1","0","0","0"],
+  ["0","0","0","0","0"]
+]
 
-def findDisappearedNumbers(nums):
-    nums.sort()
-    print(nums)
-    print("[", end="")
-    for i in range(1, len(nums)+1):
+s2 = [
+  ["1","1","0","0","0"],
+  ["1","1","0","0","0"],
+  ["0","0","1","0","0"],
+  ["0","0","0","1","1"]
+]
 
-        print(i, end=", ")
-    print("]", end="")
-    print()
+def numIslands(grid):
+        tracker = [0]*(len(grid[0]))
+        idx = 1 if grid[0][0] == 1 else 0
+        print(f"idx: {idx}")
+        print(f"s[0][0]: {grid[0][0]}")
+print("s1: -----------------")
+print(numIslands(s1))
+print("s2: -----------------")
+print(numIslands(s2))
 
 
-findDisappearedNumbers(s1)
+                        
